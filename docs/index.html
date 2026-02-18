@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ElectroShop</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Roboto,sans-serif;
+background:linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+color:white;
+}
+
+/* NAVBAR */
+
+.navbar{
+padding:20px 40px;
+background:rgba(255,255,255,0.08);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+font-family:Orbitron;
+font-size:30px;
+background:linear-gradient(90deg,#00f0ff,#00ffa2);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:30px;
+}
+
+header h1{
+font-size:50px;
+}
+
+/* GRID */
+
+.container{
+
+padding:40px;
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+
+}
+
+/* CARD */
+
+.card{
+
+background:rgba(255,255,255,0.08);
+border-radius:15px;
+padding:70px;
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:scale(1.05);
+background:rgba(255,255,255,0.15);
+
+}
+
+.card img{
+
+width:100%;
+height:220px;
+object-fit:cover;
+border-radius:10px;
+
+}
+
+.name{
+
+font-size:18px;
+margin-top:10px;
+
+}
+
+.model{
+
+color:#00f0ff;
+font-size:14px;
+margin:5px 0;
+
+}
+
+.price{
+
+color:#00ffa2;
+font-size:18px;
+margin:5px 0;
+
+}
+
+.buy{
+
+background:#00ffa2;
+border:none;
+padding:10px;
+width:100%;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+
+}
+
+.buy:hover{
+
+background:#00cc88;
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="navbar">
+
+<div class="logo">ElectroShop</div>
+
+</div>
+
+<header>
+
+<h1>Electronics Store</h1>
+
+</header>
+
+
+<div class="container">
+
+
+<!-- iPhone 17 -->
+<div class="card">
+<img src="https://minapi.beemarket.uz/prod-media/productImages/1758174433OMXeixExhauZ.webp">
+<div class="name">iPhone</div>
+<div class="model">Model: 17 Pro Max</div>
+<div class="price">$1400</div>
+<button class="buy" onclick="buy('iPhone 17 Pro Max','$1400')">Buy</button>
+</div>
+
+<!-- iPhone 16 -->
+<div class="card">
+<img src="https://istore.co.bw/cdn/shop/files/iPhone_16_Pro_Max_White_Titanium_PDP_Image_Position_2__GBEN_2048x.png?v=1727640617">
+<div class="name">iPhone</div>
+<div class="model">Model: 16 Pro Max</div>
+<div class="price">$1300</div>
+<button class="buy" onclick="buy('iPhone 16 Pro Max','$1300')">Buy</button>
+</div>
+
+<!-- iPhone 15 -->
+<div class="card">
+<img src="data:image/jpeg;base64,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">
+<div class="name">iPhone</div>
+<div class="model">Model: 15 Pro Max</div>
+<div class="price">$1100</div>
+<button class="buy" onclick="buy('iPhone 15 Pro Max','$1100')">Buy</button>
+</div>
+
+<!-- PS5 -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db?w=600">
+<div class="name">Sony PlayStation</div>
+<div class="model">Model: PlayStation 5</div>
+<div class="price">$700</div>
+<button class="buy" onclick="buy('PlayStation 5','$700')">Buy</button>
+</div>
+
+<!-- VR Headset -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=600">
+<div class="name">VR Headset</div>
+<div class="model">Model: Meta Quest 3</div>
+<div class="price">$500</div>
+<button class="buy" onclick="buy('Meta Quest 3','$500')">Buy</button>
+</div>
+
+<!-- Gaming Laptop -->
+<div class="card">
+<img src="data:image/jpeg;base64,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">
+<div class="name">Gaming Laptop</div>
+<div class="model">Model: ASUS ROG Strix</div>
+<div class="price">$1500</div>
+<button class="buy" onclick="buy('ASUS ROG Strix','$1500')">Buy</button>
+</div>
+
+<!-- Apple Watch -->
+<div class="card">
+<img src="https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=600">
+<div class="name">Apple Watch</div>
+<div class="model">Model: Ultra 2</div>
+<div class="price">$800</div>
+<button class="buy" onclick="buy('Apple Watch Ultra 2','$800')">Buy</button>
+</div>
+
+<!-- AirPods -->
+<div class="card">
+<img src="https://d1aqw5mz0wngqe.cloudfront.net/images/spree/images/2483923/attachments/large/Apple_AirPods_Pro_3_2.jpg?1757635896">
+<div class="name">AirPods</div>
+<div class="model">Model: AirPods Pro 3</div>
+<div class="price">$250</div>
+<button class="buy" onclick="buy('AirPods Pro 2','$250')">Buy</button>
+</div>
+
+</div>
+
+</div>
+
+
+<script>
+
+function buy(name,price){
+let username="wxyzasd";
+let text=`Salom, men sotib olmoqchiman:%0A%0AMahsulot: ${name}%0ANarx: ${price}`;
+window.open(`https://t.me/${username}?text=${text}`);
+}
+
+</script>
+
+</body>
+</html>
